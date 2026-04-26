@@ -1,0 +1,3064 @@
+{
+  "searches": [
+    {
+      "query": "is it too late to start over (pattern 0)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47390
+    },
+    {
+      "query": "why am I always tired (pattern 1)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 14957
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 2)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 53765
+    },
+    {
+      "query": "am I depressed or just tired (pattern 3)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 35450
+    },
+    {
+      "query": "how to know if someone loves you (pattern 4)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46913
+    },
+    {
+      "query": "why can't I sleep (pattern 5)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 11416
+    },
+    {
+      "query": "why am I so unmotivated (pattern 6)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 24521
+    },
+    {
+      "query": "is it too late to start over (pattern 7)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 36715
+    },
+    {
+      "query": "is it too late to start over (pattern 8)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 23915
+    },
+    {
+      "query": "why does my chest hurt (pattern 9)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 22328
+    },
+    {
+      "query": "why am I always tired (pattern 10)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 42868
+    },
+    {
+      "query": "is there life after death (pattern 11)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 19649
+    },
+    {
+      "query": "how to lower blood pressure (pattern 12)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 30277
+    },
+    {
+      "query": "am I depressed or just tired (pattern 13)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 21218
+    },
+    {
+      "query": "early signs of cancer (pattern 14)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 11703
+    },
+    {
+      "query": "does my ex miss me (pattern 15)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 53642
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 16)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32469
+    },
+    {
+      "query": "is my marriage over (pattern 17)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 38322
+    },
+    {
+      "query": "is my marriage over (pattern 18)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 31791
+    },
+    {
+      "query": "why did they cheat (pattern 19)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 32288
+    },
+    {
+      "query": "why can't I sleep (pattern 20)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 37376
+    },
+    {
+      "query": "does my ex miss me (pattern 21)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46883
+    },
+    {
+      "query": "how to know if someone loves you (pattern 22)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 55294
+    },
+    {
+      "query": "why am I always tired (pattern 23)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 43390
+    },
+    {
+      "query": "why am I always tired (pattern 24)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 10859
+    },
+    {
+      "query": "does my ex miss me (pattern 25)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 16127
+    },
+    {
+      "query": "how to lower blood pressure (pattern 26)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 36242
+    },
+    {
+      "query": "why does my chest hurt (pattern 27)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 54952
+    },
+    {
+      "query": "why am I always tired (pattern 28)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 21577
+    },
+    {
+      "query": "why does my chest hurt (pattern 29)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 55098
+    },
+    {
+      "query": "why am I so unmotivated (pattern 30)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 15716
+    },
+    {
+      "query": "how to make friends as an adult (pattern 31)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 28869
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 32)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 30216
+    },
+    {
+      "query": "how to forgive someone (pattern 33)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 20431
+    },
+    {
+      "query": "how to forgive someone (pattern 34)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 49362
+    },
+    {
+      "query": "how to know if someone loves you (pattern 35)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 19006
+    },
+    {
+      "query": "is there life after death (pattern 36)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22799
+    },
+    {
+      "query": "why am I always tired (pattern 37)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 53521
+    },
+    {
+      "query": "does my ex miss me (pattern 38)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 41699
+    },
+    {
+      "query": "how to know if someone loves you (pattern 39)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 35534
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 40)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41250
+    },
+    {
+      "query": "why am I always tired (pattern 41)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 56166
+    },
+    {
+      "query": "why does my chest hurt (pattern 42)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 34622
+    },
+    {
+      "query": "early signs of cancer (pattern 43)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 47208
+    },
+    {
+      "query": "why is the universe expanding (pattern 44)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 43250
+    },
+    {
+      "query": "is it too late to start over (pattern 45)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 49034
+    },
+    {
+      "query": "how to forgive someone (pattern 46)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 53421
+    },
+    {
+      "query": "am I depressed or just tired (pattern 47)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 17483
+    },
+    {
+      "query": "early signs of cancer (pattern 48)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 37940
+    },
+    {
+      "query": "why am I so unmotivated (pattern 49)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15406
+    },
+    {
+      "query": "am I depressed or just tired (pattern 50)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 21746
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 51)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 12200
+    },
+    {
+      "query": "why does my chest hurt (pattern 52)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 48988
+    },
+    {
+      "query": "how to forgive someone (pattern 53)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 34546
+    },
+    {
+      "query": "why is the universe expanding (pattern 54)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 55725
+    },
+    {
+      "query": "how to know if someone loves you (pattern 55)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 45857
+    },
+    {
+      "query": "how to know if someone loves you (pattern 56)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 58117
+    },
+    {
+      "query": "what is the meaning of life (pattern 57)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 13516
+    },
+    {
+      "query": "is my marriage over (pattern 58)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 57201
+    },
+    {
+      "query": "what happens when we die (pattern 59)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 45404
+    },
+    {
+      "query": "is it too late to start over (pattern 60)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 27266
+    },
+    {
+      "query": "is it too late to start over (pattern 61)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 24975
+    },
+    {
+      "query": "what is the meaning of life (pattern 62)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 44648
+    },
+    {
+      "query": "is there life after death (pattern 63)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 39031
+    },
+    {
+      "query": "is there life after death (pattern 64)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 25805
+    },
+    {
+      "query": "early signs of cancer (pattern 65)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 23484
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 66)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 18827
+    },
+    {
+      "query": "early signs of cancer (pattern 67)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 33366
+    },
+    {
+      "query": "does my ex miss me (pattern 68)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 58948
+    },
+    {
+      "query": "why can't I sleep (pattern 69)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 32955
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 70)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 54180
+    },
+    {
+      "query": "does my ex miss me (pattern 71)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 40569
+    },
+    {
+      "query": "how to lower blood pressure (pattern 72)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 12253
+    },
+    {
+      "query": "how to lower blood pressure (pattern 73)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47704
+    },
+    {
+      "query": "am I depressed or just tired (pattern 74)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 19130
+    },
+    {
+      "query": "what happens when we die (pattern 75)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 11912
+    },
+    {
+      "query": "how to know if someone loves you (pattern 76)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 14317
+    },
+    {
+      "query": "what is the meaning of life (pattern 77)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 26072
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 78)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 21243
+    },
+    {
+      "query": "early signs of cancer (pattern 79)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 55566
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 80)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 45569
+    },
+    {
+      "query": "how to know if someone loves you (pattern 81)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 27404
+    },
+    {
+      "query": "why am I always tired (pattern 82)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 17204
+    },
+    {
+      "query": "how to lower blood pressure (pattern 83)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 51251
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 84)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 53534
+    },
+    {
+      "query": "is my marriage over (pattern 85)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 57023
+    },
+    {
+      "query": "how to lower blood pressure (pattern 86)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 29928
+    },
+    {
+      "query": "why did they cheat (pattern 87)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 29912
+    },
+    {
+      "query": "am I depressed or just tired (pattern 88)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26880
+    },
+    {
+      "query": "is my marriage over (pattern 89)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 57509
+    },
+    {
+      "query": "how to forgive someone (pattern 90)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 24386
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 91)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 43756
+    },
+    {
+      "query": "how to forgive someone (pattern 92)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 49931
+    },
+    {
+      "query": "why am I always tired (pattern 93)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22504
+    },
+    {
+      "query": "is my marriage over (pattern 94)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 26932
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 95)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 43263
+    },
+    {
+      "query": "am I depressed or just tired (pattern 96)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 47345
+    },
+    {
+      "query": "early signs of cancer (pattern 97)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 35660
+    },
+    {
+      "query": "what is the meaning of life (pattern 98)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 58067
+    },
+    {
+      "query": "why am I so unmotivated (pattern 99)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 34565
+    },
+    {
+      "query": "how to lower blood pressure (pattern 100)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48187
+    },
+    {
+      "query": "what is the meaning of life (pattern 101)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 54356
+    },
+    {
+      "query": "why did they cheat (pattern 102)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 10857
+    },
+    {
+      "query": "why did they cheat (pattern 103)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 11363
+    },
+    {
+      "query": "why can't I sleep (pattern 104)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 44285
+    },
+    {
+      "query": "why am I always tired (pattern 105)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 12032
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 106)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 27086
+    },
+    {
+      "query": "how to make friends as an adult (pattern 107)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 54257
+    },
+    {
+      "query": "what is the meaning of life (pattern 108)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 30003
+    },
+    {
+      "query": "how to make friends as an adult (pattern 109)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32132
+    },
+    {
+      "query": "is my marriage over (pattern 110)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 34615
+    },
+    {
+      "query": "is there life after death (pattern 111)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 48181
+    },
+    {
+      "query": "how to make friends as an adult (pattern 112)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 39318
+    },
+    {
+      "query": "early signs of cancer (pattern 113)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36448
+    },
+    {
+      "query": "is there life after death (pattern 114)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 35541
+    },
+    {
+      "query": "is it too late to start over (pattern 115)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 27150
+    },
+    {
+      "query": "is it too late to start over (pattern 116)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 36578
+    },
+    {
+      "query": "how to forgive someone (pattern 117)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41166
+    },
+    {
+      "query": "is there life after death (pattern 118)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 27321
+    },
+    {
+      "query": "what happens when we die (pattern 119)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 12158
+    },
+    {
+      "query": "what is the meaning of life (pattern 120)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 48840
+    },
+    {
+      "query": "why did they cheat (pattern 121)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 23459
+    },
+    {
+      "query": "early signs of cancer (pattern 122)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 30903
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 123)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 54391
+    },
+    {
+      "query": "is my marriage over (pattern 124)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 20654
+    },
+    {
+      "query": "does my ex miss me (pattern 125)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 24236
+    },
+    {
+      "query": "how to make friends as an adult (pattern 126)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 46775
+    },
+    {
+      "query": "why am I always tired (pattern 127)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 51173
+    },
+    {
+      "query": "why can't I sleep (pattern 128)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 48645
+    },
+    {
+      "query": "how to forgive someone (pattern 129)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 58143
+    },
+    {
+      "query": "how to know if someone loves you (pattern 130)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 51182
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 131)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26536
+    },
+    {
+      "query": "early signs of cancer (pattern 132)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 50896
+    },
+    {
+      "query": "how to lower blood pressure (pattern 133)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 37315
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 134)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 35172
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 135)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 13659
+    },
+    {
+      "query": "how to know if someone loves you (pattern 136)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 48589
+    },
+    {
+      "query": "is there life after death (pattern 137)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 31336
+    },
+    {
+      "query": "how to forgive someone (pattern 138)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 13413
+    },
+    {
+      "query": "does my ex miss me (pattern 139)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 54893
+    },
+    {
+      "query": "why can't I sleep (pattern 140)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 36059
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 141)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 15154
+    },
+    {
+      "query": "how to make friends as an adult (pattern 142)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 21272
+    },
+    {
+      "query": "how to forgive someone (pattern 143)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 28823
+    },
+    {
+      "query": "why does my chest hurt (pattern 144)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48404
+    },
+    {
+      "query": "how to lower blood pressure (pattern 145)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46966
+    },
+    {
+      "query": "is my marriage over (pattern 146)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 14100
+    },
+    {
+      "query": "early signs of cancer (pattern 147)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 31016
+    },
+    {
+      "query": "why did they cheat (pattern 148)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48027
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 149)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 24172
+    },
+    {
+      "query": "why does my chest hurt (pattern 150)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 41208
+    },
+    {
+      "query": "why am I always tired (pattern 151)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 33619
+    },
+    {
+      "query": "why did they cheat (pattern 152)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 18023
+    },
+    {
+      "query": "is it too late to start over (pattern 153)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 15381
+    },
+    {
+      "query": "how to lower blood pressure (pattern 154)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 29091
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 155)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 34656
+    },
+    {
+      "query": "why am I always tired (pattern 156)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 19001
+    },
+    {
+      "query": "how to forgive someone (pattern 157)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 27145
+    },
+    {
+      "query": "why can't I sleep (pattern 158)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 22325
+    },
+    {
+      "query": "what is the meaning of life (pattern 159)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 55237
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 160)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 56986
+    },
+    {
+      "query": "is there life after death (pattern 161)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 19522
+    },
+    {
+      "query": "why does my chest hurt (pattern 162)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 41660
+    },
+    {
+      "query": "why can't I sleep (pattern 163)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15846
+    },
+    {
+      "query": "is there life after death (pattern 164)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48529
+    },
+    {
+      "query": "is there life after death (pattern 165)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 18334
+    },
+    {
+      "query": "is my marriage over (pattern 166)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 59301
+    },
+    {
+      "query": "does my ex miss me (pattern 167)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 53630
+    },
+    {
+      "query": "is there life after death (pattern 168)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 34446
+    },
+    {
+      "query": "why am I so unmotivated (pattern 169)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 41876
+    },
+    {
+      "query": "early signs of cancer (pattern 170)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 52834
+    },
+    {
+      "query": "early signs of cancer (pattern 171)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32125
+    },
+    {
+      "query": "how to lower blood pressure (pattern 172)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 33077
+    },
+    {
+      "query": "how to lower blood pressure (pattern 173)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 58630
+    },
+    {
+      "query": "how to know if someone loves you (pattern 174)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 37389
+    },
+    {
+      "query": "why did they cheat (pattern 175)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 41240
+    },
+    {
+      "query": "early signs of cancer (pattern 176)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36913
+    },
+    {
+      "query": "does my ex miss me (pattern 177)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 12924
+    },
+    {
+      "query": "why does my chest hurt (pattern 178)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 37097
+    },
+    {
+      "query": "how to lower blood pressure (pattern 179)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 48131
+    },
+    {
+      "query": "why can't I sleep (pattern 180)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 56730
+    },
+    {
+      "query": "what happens when we die (pattern 181)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 30919
+    },
+    {
+      "query": "early signs of cancer (pattern 182)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 59031
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 183)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 49267
+    },
+    {
+      "query": "why is the universe expanding (pattern 184)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22748
+    },
+    {
+      "query": "what is the meaning of life (pattern 185)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 24632
+    },
+    {
+      "query": "why can't I sleep (pattern 186)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 49334
+    },
+    {
+      "query": "does my ex miss me (pattern 187)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17578
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 188)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22884
+    },
+    {
+      "query": "why am I always tired (pattern 189)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 13078
+    },
+    {
+      "query": "is it too late to start over (pattern 190)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 35365
+    },
+    {
+      "query": "does my ex miss me (pattern 191)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 15040
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 192)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 49886
+    },
+    {
+      "query": "does my ex miss me (pattern 193)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 35131
+    },
+    {
+      "query": "does my ex miss me (pattern 194)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 18299
+    },
+    {
+      "query": "early signs of cancer (pattern 195)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15429
+    },
+    {
+      "query": "what is the meaning of life (pattern 196)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 44359
+    },
+    {
+      "query": "how to make friends as an adult (pattern 197)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 59345
+    },
+    {
+      "query": "early signs of cancer (pattern 198)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 27938
+    },
+    {
+      "query": "why is the universe expanding (pattern 199)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 30647
+    },
+    {
+      "query": "is it too late to start over (pattern 200)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 36539
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 201)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 16872
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 202)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 35233
+    },
+    {
+      "query": "how to forgive someone (pattern 203)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 38651
+    },
+    {
+      "query": "why am I always tired (pattern 204)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 47494
+    },
+    {
+      "query": "is my marriage over (pattern 205)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 53442
+    },
+    {
+      "query": "why did they cheat (pattern 206)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 29358
+    },
+    {
+      "query": "why does my chest hurt (pattern 207)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 40315
+    },
+    {
+      "query": "why am I so unmotivated (pattern 208)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 11417
+    },
+    {
+      "query": "does my ex miss me (pattern 209)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17522
+    },
+    {
+      "query": "am I depressed or just tired (pattern 210)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 38283
+    },
+    {
+      "query": "why is the universe expanding (pattern 211)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36087
+    },
+    {
+      "query": "why can't I sleep (pattern 212)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 37344
+    },
+    {
+      "query": "does my ex miss me (pattern 213)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 16658
+    },
+    {
+      "query": "how to lower blood pressure (pattern 214)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 18237
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 215)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 58371
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 216)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 47390
+    },
+    {
+      "query": "does my ex miss me (pattern 217)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 22147
+    },
+    {
+      "query": "what is the meaning of life (pattern 218)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47559
+    },
+    {
+      "query": "what happens when we die (pattern 219)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 35715
+    },
+    {
+      "query": "how to lower blood pressure (pattern 220)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 35993
+    },
+    {
+      "query": "what happens when we die (pattern 221)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22382
+    },
+    {
+      "query": "why am I always tired (pattern 222)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 17184
+    },
+    {
+      "query": "how to know if someone loves you (pattern 223)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 50114
+    },
+    {
+      "query": "is my marriage over (pattern 224)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 11284
+    },
+    {
+      "query": "am I depressed or just tired (pattern 225)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 42126
+    },
+    {
+      "query": "is my marriage over (pattern 226)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 38406
+    },
+    {
+      "query": "does my ex miss me (pattern 227)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 10094
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 228)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 13889
+    },
+    {
+      "query": "why does my chest hurt (pattern 229)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 16398
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 230)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 35217
+    },
+    {
+      "query": "how to lower blood pressure (pattern 231)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 19459
+    },
+    {
+      "query": "why can't I sleep (pattern 232)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 50505
+    },
+    {
+      "query": "how to lower blood pressure (pattern 233)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 29133
+    },
+    {
+      "query": "how to forgive someone (pattern 234)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 54157
+    },
+    {
+      "query": "is my marriage over (pattern 235)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 43943
+    },
+    {
+      "query": "is it too late to start over (pattern 236)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40352
+    },
+    {
+      "query": "is it too late to start over (pattern 237)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 54085
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 238)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 55241
+    },
+    {
+      "query": "why am I so unmotivated (pattern 239)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 14361
+    },
+    {
+      "query": "why did they cheat (pattern 240)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 56246
+    },
+    {
+      "query": "why can't I sleep (pattern 241)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 52386
+    },
+    {
+      "query": "why did they cheat (pattern 242)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 25930
+    },
+    {
+      "query": "how to lower blood pressure (pattern 243)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 15616
+    },
+    {
+      "query": "why am I so unmotivated (pattern 244)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47958
+    },
+    {
+      "query": "early signs of cancer (pattern 245)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 29496
+    },
+    {
+      "query": "how to lower blood pressure (pattern 246)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 14058
+    },
+    {
+      "query": "why am I always tired (pattern 247)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 56586
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 248)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 50766
+    },
+    {
+      "query": "what is the meaning of life (pattern 249)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 26096
+    },
+    {
+      "query": "how to make friends as an adult (pattern 250)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 18369
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 251)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 40641
+    },
+    {
+      "query": "how to forgive someone (pattern 252)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 38018
+    },
+    {
+      "query": "why is the universe expanding (pattern 253)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 29721
+    },
+    {
+      "query": "is my marriage over (pattern 254)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 40927
+    },
+    {
+      "query": "why am I always tired (pattern 255)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 10585
+    },
+    {
+      "query": "early signs of cancer (pattern 256)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 13308
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 257)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 24891
+    },
+    {
+      "query": "why does my chest hurt (pattern 258)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 26813
+    },
+    {
+      "query": "is my marriage over (pattern 259)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 16764
+    },
+    {
+      "query": "how to know if someone loves you (pattern 260)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 27114
+    },
+    {
+      "query": "is my marriage over (pattern 261)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 11724
+    },
+    {
+      "query": "how to make friends as an adult (pattern 262)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17878
+    },
+    {
+      "query": "how to make friends as an adult (pattern 263)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 51073
+    },
+    {
+      "query": "why did they cheat (pattern 264)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 22406
+    },
+    {
+      "query": "how to forgive someone (pattern 265)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 37932
+    },
+    {
+      "query": "why am I always tired (pattern 266)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 16863
+    },
+    {
+      "query": "is it too late to start over (pattern 267)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 15093
+    },
+    {
+      "query": "how to lower blood pressure (pattern 268)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 55821
+    },
+    {
+      "query": "why can't I sleep (pattern 269)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15135
+    },
+    {
+      "query": "does my ex miss me (pattern 270)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 53991
+    },
+    {
+      "query": "how to know if someone loves you (pattern 271)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 13956
+    },
+    {
+      "query": "how to know if someone loves you (pattern 272)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 37204
+    },
+    {
+      "query": "how to forgive someone (pattern 273)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 43837
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 274)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 58754
+    },
+    {
+      "query": "why can't I sleep (pattern 275)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 23744
+    },
+    {
+      "query": "how to forgive someone (pattern 276)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 44437
+    },
+    {
+      "query": "how to forgive someone (pattern 277)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 51375
+    },
+    {
+      "query": "is it too late to start over (pattern 278)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 54038
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 279)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26805
+    },
+    {
+      "query": "early signs of cancer (pattern 280)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15544
+    },
+    {
+      "query": "is it too late to start over (pattern 281)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 56476
+    },
+    {
+      "query": "why did they cheat (pattern 282)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22225
+    },
+    {
+      "query": "why does my chest hurt (pattern 283)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 19674
+    },
+    {
+      "query": "how to lower blood pressure (pattern 284)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 27561
+    },
+    {
+      "query": "why am I so unmotivated (pattern 285)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 19864
+    },
+    {
+      "query": "is there life after death (pattern 286)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 18897
+    },
+    {
+      "query": "early signs of cancer (pattern 287)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 31083
+    },
+    {
+      "query": "how to know if someone loves you (pattern 288)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 23729
+    },
+    {
+      "query": "is there life after death (pattern 289)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 35985
+    },
+    {
+      "query": "why am I so unmotivated (pattern 290)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 35114
+    },
+    {
+      "query": "why am I always tired (pattern 291)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 37201
+    },
+    {
+      "query": "is it too late to start over (pattern 292)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 10889
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 293)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15799
+    },
+    {
+      "query": "how to know if someone loves you (pattern 294)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 58332
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 295)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 54433
+    },
+    {
+      "query": "does my ex miss me (pattern 296)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 46268
+    },
+    {
+      "query": "why am I always tired (pattern 297)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 27902
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 298)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40326
+    },
+    {
+      "query": "why does my chest hurt (pattern 299)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32846
+    },
+    {
+      "query": "why is the universe expanding (pattern 300)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 55295
+    },
+    {
+      "query": "how to make friends as an adult (pattern 301)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 58414
+    },
+    {
+      "query": "is my marriage over (pattern 302)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 51056
+    },
+    {
+      "query": "why is the universe expanding (pattern 303)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 19130
+    },
+    {
+      "query": "why am I always tired (pattern 304)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 31720
+    },
+    {
+      "query": "why am I so unmotivated (pattern 305)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32336
+    },
+    {
+      "query": "how to forgive someone (pattern 306)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41118
+    },
+    {
+      "query": "is my marriage over (pattern 307)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 27509
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 308)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 25877
+    },
+    {
+      "query": "how to lower blood pressure (pattern 309)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32135
+    },
+    {
+      "query": "why am I always tired (pattern 310)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 45421
+    },
+    {
+      "query": "how to lower blood pressure (pattern 311)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 57101
+    },
+    {
+      "query": "how to forgive someone (pattern 312)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48282
+    },
+    {
+      "query": "is it too late to start over (pattern 313)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 44955
+    },
+    {
+      "query": "early signs of cancer (pattern 314)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 42784
+    },
+    {
+      "query": "why can't I sleep (pattern 315)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 53139
+    },
+    {
+      "query": "what happens when we die (pattern 316)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 50144
+    },
+    {
+      "query": "early signs of cancer (pattern 317)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 56401
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 318)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 23544
+    },
+    {
+      "query": "how to lower blood pressure (pattern 319)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 25059
+    },
+    {
+      "query": "why am I so unmotivated (pattern 320)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 19511
+    },
+    {
+      "query": "how to know if someone loves you (pattern 321)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 19654
+    },
+    {
+      "query": "am I depressed or just tired (pattern 322)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41553
+    },
+    {
+      "query": "how to lower blood pressure (pattern 323)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26113
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 324)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36708
+    },
+    {
+      "query": "early signs of cancer (pattern 325)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 37129
+    },
+    {
+      "query": "how to forgive someone (pattern 326)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 57040
+    },
+    {
+      "query": "how to forgive someone (pattern 327)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 37043
+    },
+    {
+      "query": "early signs of cancer (pattern 328)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 28184
+    },
+    {
+      "query": "is my marriage over (pattern 329)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 58163
+    },
+    {
+      "query": "is my marriage over (pattern 330)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40644
+    },
+    {
+      "query": "what is the meaning of life (pattern 331)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 47154
+    },
+    {
+      "query": "how to lower blood pressure (pattern 332)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 55935
+    },
+    {
+      "query": "am I depressed or just tired (pattern 333)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 31616
+    },
+    {
+      "query": "how to forgive someone (pattern 334)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 29280
+    },
+    {
+      "query": "why did they cheat (pattern 335)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 34077
+    },
+    {
+      "query": "does my ex miss me (pattern 336)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46068
+    },
+    {
+      "query": "why can't I sleep (pattern 337)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 44499
+    },
+    {
+      "query": "how to make friends as an adult (pattern 338)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 24121
+    },
+    {
+      "query": "how to make friends as an adult (pattern 339)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 47043
+    },
+    {
+      "query": "why am I always tired (pattern 340)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 28096
+    },
+    {
+      "query": "why am I so unmotivated (pattern 341)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 34168
+    },
+    {
+      "query": "why am I so unmotivated (pattern 342)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 44385
+    },
+    {
+      "query": "does my ex miss me (pattern 343)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 21665
+    },
+    {
+      "query": "is my marriage over (pattern 344)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 33121
+    },
+    {
+      "query": "why does my chest hurt (pattern 345)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 27985
+    },
+    {
+      "query": "early signs of cancer (pattern 346)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 34756
+    },
+    {
+      "query": "does my ex miss me (pattern 347)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 41729
+    },
+    {
+      "query": "does my ex miss me (pattern 348)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 57389
+    },
+    {
+      "query": "how to know if someone loves you (pattern 349)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 34023
+    },
+    {
+      "query": "is it too late to start over (pattern 350)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46841
+    },
+    {
+      "query": "what happens when we die (pattern 351)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 40488
+    },
+    {
+      "query": "am I depressed or just tired (pattern 352)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 46526
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 353)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 50798
+    },
+    {
+      "query": "why is the universe expanding (pattern 354)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 23205
+    },
+    {
+      "query": "is there life after death (pattern 355)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 42132
+    },
+    {
+      "query": "is my marriage over (pattern 356)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48113
+    },
+    {
+      "query": "why am I always tired (pattern 357)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 37067
+    },
+    {
+      "query": "how to forgive someone (pattern 358)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 29945
+    },
+    {
+      "query": "what happens when we die (pattern 359)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 56540
+    },
+    {
+      "query": "how to make friends as an adult (pattern 360)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41035
+    },
+    {
+      "query": "is it too late to start over (pattern 361)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 20410
+    },
+    {
+      "query": "what happens when we die (pattern 362)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 28912
+    },
+    {
+      "query": "why does my chest hurt (pattern 363)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 37318
+    },
+    {
+      "query": "how to make friends as an adult (pattern 364)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 33724
+    },
+    {
+      "query": "is my marriage over (pattern 365)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 30167
+    },
+    {
+      "query": "what is the meaning of life (pattern 366)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 55285
+    },
+    {
+      "query": "am I depressed or just tired (pattern 367)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 26676
+    },
+    {
+      "query": "early signs of cancer (pattern 368)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 24384
+    },
+    {
+      "query": "am I depressed or just tired (pattern 369)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17861
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 370)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17891
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 371)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 14870
+    },
+    {
+      "query": "am I depressed or just tired (pattern 372)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 57642
+    },
+    {
+      "query": "why did they cheat (pattern 373)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40038
+    },
+    {
+      "query": "why is the universe expanding (pattern 374)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 35223
+    },
+    {
+      "query": "why did they cheat (pattern 375)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 50162
+    },
+    {
+      "query": "is it too late to start over (pattern 376)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 35876
+    },
+    {
+      "query": "how to lower blood pressure (pattern 377)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 51018
+    },
+    {
+      "query": "why is the universe expanding (pattern 378)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 55189
+    },
+    {
+      "query": "how to lower blood pressure (pattern 379)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 44799
+    },
+    {
+      "query": "how to know if someone loves you (pattern 380)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 11760
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 381)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 30444
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 382)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 25758
+    },
+    {
+      "query": "how to lower blood pressure (pattern 383)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46149
+    },
+    {
+      "query": "what happens when we die (pattern 384)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40412
+    },
+    {
+      "query": "how to lower blood pressure (pattern 385)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 28308
+    },
+    {
+      "query": "why did they cheat (pattern 386)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 30634
+    },
+    {
+      "query": "how to know if someone loves you (pattern 387)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 47180
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 388)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 44106
+    },
+    {
+      "query": "why am I always tired (pattern 389)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 37131
+    },
+    {
+      "query": "why am I always tired (pattern 390)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 11589
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 391)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 57034
+    },
+    {
+      "query": "how to lower blood pressure (pattern 392)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 28723
+    },
+    {
+      "query": "how to lower blood pressure (pattern 393)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 45203
+    },
+    {
+      "query": "why is the universe expanding (pattern 394)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 51275
+    },
+    {
+      "query": "how to know if someone loves you (pattern 395)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36965
+    },
+    {
+      "query": "how to know if someone loves you (pattern 396)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46565
+    },
+    {
+      "query": "how to make friends as an adult (pattern 397)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 54997
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 398)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 52528
+    },
+    {
+      "query": "how to lower blood pressure (pattern 399)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 13164
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 400)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17189
+    },
+    {
+      "query": "is there life after death (pattern 401)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 33101
+    },
+    {
+      "query": "how to forgive someone (pattern 402)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 23316
+    },
+    {
+      "query": "why did they cheat (pattern 403)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 10745
+    },
+    {
+      "query": "is there life after death (pattern 404)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 54559
+    },
+    {
+      "query": "what is the meaning of life (pattern 405)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 27851
+    },
+    {
+      "query": "why does my chest hurt (pattern 406)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15561
+    },
+    {
+      "query": "how to forgive someone (pattern 407)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 19722
+    },
+    {
+      "query": "how to know if someone loves you (pattern 408)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 30815
+    },
+    {
+      "query": "how to forgive someone (pattern 409)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 13326
+    },
+    {
+      "query": "is there life after death (pattern 410)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 50764
+    },
+    {
+      "query": "what is the meaning of life (pattern 411)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22205
+    },
+    {
+      "query": "why is the universe expanding (pattern 412)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 18826
+    },
+    {
+      "query": "why does my chest hurt (pattern 413)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 29651
+    },
+    {
+      "query": "does my ex miss me (pattern 414)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 50729
+    },
+    {
+      "query": "why can't I sleep (pattern 415)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47042
+    },
+    {
+      "query": "why am I so unmotivated (pattern 416)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 32750
+    },
+    {
+      "query": "is my marriage over (pattern 417)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26191
+    },
+    {
+      "query": "how to forgive someone (pattern 418)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47175
+    },
+    {
+      "query": "why can't I sleep (pattern 419)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 31615
+    },
+    {
+      "query": "how to lower blood pressure (pattern 420)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 49664
+    },
+    {
+      "query": "is there life after death (pattern 421)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 25470
+    },
+    {
+      "query": "is it too late to start over (pattern 422)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15229
+    },
+    {
+      "query": "why am I so unmotivated (pattern 423)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36648
+    },
+    {
+      "query": "what is the meaning of life (pattern 424)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 33985
+    },
+    {
+      "query": "how to forgive someone (pattern 425)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 33440
+    },
+    {
+      "query": "early signs of cancer (pattern 426)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41507
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 427)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36183
+    },
+    {
+      "query": "why did they cheat (pattern 428)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 51856
+    },
+    {
+      "query": "is there life after death (pattern 429)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 49504
+    },
+    {
+      "query": "how to forgive someone (pattern 430)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 23878
+    },
+    {
+      "query": "early signs of cancer (pattern 431)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 11814
+    },
+    {
+      "query": "why can't I sleep (pattern 432)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 19791
+    },
+    {
+      "query": "what happens when we die (pattern 433)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22985
+    },
+    {
+      "query": "does my ex miss me (pattern 434)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 12532
+    },
+    {
+      "query": "why am I always tired (pattern 435)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 19177
+    },
+    {
+      "query": "what is the meaning of life (pattern 436)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 43085
+    },
+    {
+      "query": "is it too late to start over (pattern 437)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26722
+    },
+    {
+      "query": "why does my chest hurt (pattern 438)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 10315
+    },
+    {
+      "query": "why is the universe expanding (pattern 439)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 46053
+    },
+    {
+      "query": "why does my chest hurt (pattern 440)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 42888
+    },
+    {
+      "query": "why did they cheat (pattern 441)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 49699
+    },
+    {
+      "query": "why am I always tired (pattern 442)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48034
+    },
+    {
+      "query": "am I depressed or just tired (pattern 443)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 36991
+    },
+    {
+      "query": "how to forgive someone (pattern 444)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 46639
+    },
+    {
+      "query": "early signs of cancer (pattern 445)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 42792
+    },
+    {
+      "query": "why is the universe expanding (pattern 446)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46366
+    },
+    {
+      "query": "how to make friends as an adult (pattern 447)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 31908
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 448)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 15864
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 449)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 33085
+    },
+    {
+      "query": "why did they cheat (pattern 450)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 39059
+    },
+    {
+      "query": "why can't I sleep (pattern 451)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 18003
+    },
+    {
+      "query": "does my ex miss me (pattern 452)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 14477
+    },
+    {
+      "query": "why is the universe expanding (pattern 453)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 14535
+    },
+    {
+      "query": "early signs of cancer (pattern 454)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 19872
+    },
+    {
+      "query": "how to know if someone loves you (pattern 455)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 29740
+    },
+    {
+      "query": "what happens when we die (pattern 456)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 14792
+    },
+    {
+      "query": "how to lower blood pressure (pattern 457)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 38506
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 458)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 46157
+    },
+    {
+      "query": "why am I so unmotivated (pattern 459)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 11587
+    },
+    {
+      "query": "how to know if someone loves you (pattern 460)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 22120
+    },
+    {
+      "query": "how to lower blood pressure (pattern 461)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 55393
+    },
+    {
+      "query": "does my ex miss me (pattern 462)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26963
+    },
+    {
+      "query": "why am I always tired (pattern 463)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 28393
+    },
+    {
+      "query": "why does my chest hurt (pattern 464)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17159
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 465)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 56068
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 466)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41444
+    },
+    {
+      "query": "how to make friends as an adult (pattern 467)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 36455
+    },
+    {
+      "query": "early signs of cancer (pattern 468)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 26557
+    },
+    {
+      "query": "how to make friends as an adult (pattern 469)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48663
+    },
+    {
+      "query": "why is the universe expanding (pattern 470)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32600
+    },
+    {
+      "query": "how to know if someone loves you (pattern 471)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 32969
+    },
+    {
+      "query": "does my ex miss me (pattern 472)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 48692
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 473)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 56372
+    },
+    {
+      "query": "why am I always tired (pattern 474)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 56188
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 475)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 14836
+    },
+    {
+      "query": "is my marriage over (pattern 476)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40336
+    },
+    {
+      "query": "what is the meaning of life (pattern 477)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 18404
+    },
+    {
+      "query": "how to forgive someone (pattern 478)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47912
+    },
+    {
+      "query": "am I depressed or just tired (pattern 479)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 30672
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 480)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 35751
+    },
+    {
+      "query": "how to forgive someone (pattern 481)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 26789
+    },
+    {
+      "query": "is my marriage over (pattern 482)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 30324
+    },
+    {
+      "query": "how to forgive someone (pattern 483)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 12221
+    },
+    {
+      "query": "why did they cheat (pattern 484)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 59278
+    },
+    {
+      "query": "does my ex miss me (pattern 485)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 34148
+    },
+    {
+      "query": "why is the universe expanding (pattern 486)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 36245
+    },
+    {
+      "query": "how to lower blood pressure (pattern 487)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 48180
+    },
+    {
+      "query": "how to make friends as an adult (pattern 488)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 28017
+    },
+    {
+      "query": "early signs of cancer (pattern 489)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 49339
+    },
+    {
+      "query": "why did they cheat (pattern 490)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 11559
+    },
+    {
+      "query": "why does my chest hurt (pattern 491)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 30793
+    },
+    {
+      "query": "early signs of cancer (pattern 492)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40497
+    },
+    {
+      "query": "how to make friends as an adult (pattern 493)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 36532
+    },
+    {
+      "query": "is it a heart attack or anxiety (pattern 494)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 26080
+    },
+    {
+      "query": "how to forgive someone (pattern 495)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 41547
+    },
+    {
+      "query": "what happens when we die (pattern 496)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 54641
+    },
+    {
+      "query": "early signs of cancer (pattern 497)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 51345
+    },
+    {
+      "query": "is it too late to start over (pattern 498)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 44908
+    },
+    {
+      "query": "why does my chest hurt (pattern 499)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 14641
+    },
+    {
+      "query": "why does my chest hurt (pattern 500)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 59277
+    },
+    {
+      "query": "why can't I sleep (pattern 501)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 17529
+    },
+    {
+      "query": "what is the meaning of life (pattern 502)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 47696
+    },
+    {
+      "query": "is it too late to start over (pattern 503)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 12863
+    },
+    {
+      "query": "what happens when we die (pattern 504)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 21787
+    },
+    {
+      "query": "what is the meaning of life (pattern 505)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 16980
+    },
+    {
+      "query": "why am I so unmotivated (pattern 506)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 40436
+    },
+    {
+      "query": "why is the universe expanding (pattern 507)",
+      "category": "Health",
+      "timeOfDay": "evening",
+      "volume": 47747
+    },
+    {
+      "query": "signs of a toxic relationship (pattern 508)",
+      "category": "Health",
+      "timeOfDay": "day",
+      "volume": 46583
+    },
+    {
+      "query": "is it too late to start over (pattern 509)",
+      "category": "Health",
+      "timeOfDay": "latenight",
+      "volume": 23966
+    }
+  ]
+}

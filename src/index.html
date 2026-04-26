@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REDACTED.SO</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Fragment+Mono&family=Space+Grotesk:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Unbounded:wght@400;700;900&display=swap');
+    </style>
+    
+    <!-- Dependencies -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" defer></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/exif-js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js" defer></script>
+    <!-- Map Dependencies for Tool 06 & Tool 21 -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js"></script>
+    <!-- End Dependencies -->
+    
+    <style>
+/* CSS_INJECT */
+    </style>
+</head>
+<body>
+    <!-- SVG Filters for Liquid Glass and Film Grain -->
+    <svg style="position:absolute;width:0;height:0">
+        <defs>
+            <filter id="glass-distortion">
+                <feTurbulence type="fractalNoise" baseFrequency="0.015 0.015" numOctaves="2" seed="2" result="noise" />
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="3" xChannelSelector="R" yChannelSelector="G" result="displaced" />
+                <feComposite in="displaced" in2="SourceGraphic" operator="atop"/>
+            </filter>
+            
+            <filter id="film-grain">
+                <feTurbulence type="fractalNoise" baseFrequency="0.65" result="noise" />
+                <feColorMatrix type="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 0.3 0" in="noise" result="coloredNoise" />
+                <feComposite operator="in" in="coloredNoise" in2="SourceGraphic" result="composite" />
+                <feBlend mode="multiply" in="composite" in2="SourceGraphic" />
+            </filter>
+        </defs>
+    </svg>
+
+    <!-- Background Layers -->
+    <div id="ambient-layer">
+        <div class="ambient-blob" id="blob-1"></div>
+        <div class="ambient-blob" id="blob-2"></div>
+        <div class="ambient-blob" id="blob-3"></div>
+    </div>
+    
+    <div id="grid-layer"></div>
+    <div id="noise-layer"></div>
+    <div id="scan-line-layer"></div>
+
+    <!-- Main Application Container -->
+    <div id="app">
+        <!-- Navigation Bar -->
+        <nav id="navbar" class="glass-surface">
+            <!-- Left -->
+            <div id="nav-brand" class="interactive" onclick="AppState.navigateTo('home')">
+                <div id="nav-logo" class="glitch-text" data-text="REDACTED">REDACTED</div>
+                <div id="nav-domain">redacted.so</div>
+            </div>
+            
+            <!-- Center -->
+            <div id="nav-center">
+                <div class="nav-pill active interactive">YOU ARE THE TARGET</div>
+                <div class="nav-pill interactive">THE WORLD HAS A HIDDEN LAYER</div>
+                <div class="nav-pill interactive">THE MIRROR SHOWS MORE THAN YOUR FACE</div>
+            </div>
+            
+            <!-- Right -->
+            <div id="nav-status" class="redacted-text">
+                NO DATA TRANSMITTED <span class="pulse-dot"></span>
+            </div>
+        </nav>
+
+        <!-- Redaction Bar (Top Counter Bar) -->
+        <div id="redaction-bar" class="glass-surface">
+            <span class="rb-label">REDACTION BAR:</span>
+            <span class="rb-value rb-stripped">METADATA FIELDS STRIPPED: <span id="count-stripped">0</span></span>
+            <span class="rb-separator"></span>
+            <span class="rb-value rb-surfaced">DATA POINTS SURFACED: <span id="count-surfaced">0</span></span>
+            <span class="rb-separator"></span>
+            <span class="rb-value rb-processed">FILES PROCESSED: <span id="count-processed">0</span></span>
+            <div class="rb-spacer"></div>
+            <span class="rb-disclaimer">SESSION ONLY — NO DATA PERSISTED</span>
+        </div>
+
+        <!-- Content Area where views are injected -->
+        <main id="content-area">
+        </main>
+        
+        <!-- Tool containers for Category 03 -->
+        <div id="tool-13-container" class="tool-view" data-tool="13" style="display:none;"></div>
+        <div id="tool-14-container" class="tool-view" data-tool="14" style="display:none;"></div>
+        <div id="tool-15-container" class="tool-view" data-tool="15" style="display:none;"></div>
+        <div id="tool-16-container" class="tool-view" data-tool="16" style="display:none;"></div>
+        <div id="tool-17-container" class="tool-view" data-tool="17" style="display:none;"></div>
+        <div id="tool-18-container" class="tool-view" data-tool="18" style="display:none;"></div>
+        <div id="tool-19-container" class="tool-view" data-tool="19" style="display:none;"></div>
+        <div id="tool-20-container" class="tool-view" data-tool="20" style="display:none;"></div>
+        <div id="tool-21-container" class="tool-view" data-tool="21" style="display:none;"></div>
+        <div id="tool-22-container" class="tool-view" data-tool="22" style="display:none;"></div>
+        <div id="tool-23-container" class="tool-view" data-tool="23" style="display:none;"></div>
+    </div>
+
+    <!-- Modals Container -->
+    <div id="modals-container"></div>
+    <!-- Settings Panel -->
+    <div id="settings-panel"></div>
+
+    <!-- Page Load Overlay -->
+    <div id="page-load-overlay">
+        <div id="page-load-logo-container">
+            <div id="page-load-logo">REDACTED</div>
+            <div id="page-load-rect"></div>
+        </div>
+    </div>
+
+    <!-- Footer Scanning Bar -->
+    <div id="footer-scan-bar"></div>
+
+    <script>
+/* JS_INJECT */
+    </script>
+</body>
+</html>

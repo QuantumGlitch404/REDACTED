@@ -1,0 +1,199 @@
+/* Base tool styles for Category 03: THE MIRROR SHOWS MORE THAN YOUR FACE */
+/* Adheres to strict A11y and UX requirements */
+
+.tool-container {
+    padding: 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    min-height: calc(100vh - 80px); /* Account for generic headers */
+    width: 100%;
+    color: #e8e8e8;
+    background: #0a0a0a;
+    font-family: var(--font-body, "Courier New", Courier, monospace);
+    overflow-x: hidden;
+}
+
+.tool-header {
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.tool-title {
+    font-family: var(--font-heading, "Arial", sans-serif);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #e8e8e8;
+    letter-spacing: -0.5px;
+}
+
+.tool-tagline {
+    font-size: 13px;
+    color: #888888;
+    font-style: italic;
+}
+
+/* Base Accessibility / Focus */
+*:focus {
+    outline: 2px dashed #888888;
+    outline-offset: 4px;
+}
+
+.back-button {
+    background: transparent;
+    border: none;
+    color: #e8e8e8;
+    font-size: 24px;
+    cursor: pointer;
+    padding: 10px;
+    margin: -10px -10px 10px -10px;
+    min-width: 44px; /* Mobile tap target logic */
+    min-height: 44px;
+    display: inline-block;
+}
+
+.back-button:hover {
+    color: #8b0000;
+}
+
+.btn-primary, .btn-secondary {
+    background: transparent;
+    border: 1px solid #333;
+    color: #e8e8e8;
+    padding: 12px 24px;
+    font-family: var(--font-label, "Courier New", monospace);
+    font-size: 12px;
+    text-transform: uppercase;
+    cursor: pointer;
+    min-width: 44px;
+    min-height: 44px;
+    transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+    border-color: #8b0000;
+    color: #8b0000;
+    background: rgba(139, 0, 0, 0.05);
+}
+
+.btn-secondary:hover {
+    border-color: #888;
+    color: #e8e8e8;
+}
+
+.toggle {
+    display: inline-block;
+    padding: 6px 12px;
+    border: 1px dashed #333;
+    cursor: pointer;
+    min-height: 44px; 
+    line-height: 32px; /* vertically center within the 44px constraints */
+    color: #888;
+    user-select: none;
+}
+
+.toggle.active {
+    border-color: #8b0000;
+    color: #e8e8e8;
+    background: rgba(139, 0, 0, 0.1);
+}
+
+.counter-large {
+    font-family: var(--font-heading, "Arial", sans-serif);
+    font-size: 32px;
+    font-weight: 700;
+    letter-spacing: -0.05em;
+    color: #e8e8e8;
+}
+
+.data-display {
+    padding: 20px;
+    border: 1px dashed #333;
+    margin-bottom: 15px;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Shared Transitions */
+.fade-in {
+    animation: fadeIn 0.4s ease forwards;
+}
+
+.fade-out {
+    animation: fadeOut 0.4s ease forwards;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes fadeOut {
+    from { opacity: 1; }
+    to { opacity: 0; }
+}
+
+/* ERROR STATE UI as specified */
+.error-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    text-align: center;
+    padding: 40px;
+}
+
+.error-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color: #8b0000;
+}
+
+.error-title {
+    font-weight: 700;
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #e8e8e8;
+}
+
+.error-message {
+    font-size: 14px;
+    color: #888;
+    margin-bottom: 30px;
+    max-width: 400px;
+}
+
+.error-actions {
+    display: flex;
+    gap: 15px;
+}
+
+/* RWD Breakpoints */
+@media (min-width: 768px) {
+    .tool-container {
+        padding: 40px;
+    }
+    
+    .tool-header {
+        padding: 20px 40px;
+        margin-bottom: 40px;
+    }
+    
+    .tool-title {
+        font-size: 24px;
+    }
+
+    .counter-large {
+        font-size: 64px;
+    }
+}
+
+/* Accessibility: Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

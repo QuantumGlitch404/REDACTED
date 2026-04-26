@@ -1,0 +1,501 @@
+{
+  "quotes": [
+    {
+      "text": "I have offended God and mankind because my work did not reach the quality it should have.",
+      "name": "Leonardo da Vinci",
+      "year": 1519,
+      "category": "artist",
+      "source": "Biographer Giorgio Vasari"
+    },
+    {
+      "text": "I should never have switched from Scotch to Martinis.",
+      "name": "Humphrey Bogart",
+      "year": 1957,
+      "category": "entertainer",
+      "source": "Witnessed by family"
+    },
+    {
+      "text": "I'm bored with it all.",
+      "name": "Winston Churchill",
+      "year": 1965,
+      "category": "political",
+      "source": "Spoken before slipping into a coma"
+    },
+    {
+      "text": "Thomas Jefferson still survives.",
+      "name": "John Adams",
+      "year": 1826,
+      "category": "political",
+      "source": "On July 4th, unaware Jefferson had died hours earlier"
+    },
+    {
+      "text": "Let's cool it, brothers.",
+      "name": "Malcolm X",
+      "year": 1965,
+      "category": "political",
+      "source": "Spoken during his assassination"
+    },
+    {
+      "text": "I'd hate to die twice. It's so boring.",
+      "name": "Richard Feynman",
+      "year": 1988,
+      "category": "scientist",
+      "source": "Spoken to a friend"
+    },
+    {
+      "text": "Et tu, Brute?",
+      "name": "Julius Caesar",
+      "year": -44,
+      "category": "military",
+      "source": "Shakespearean origin, attributed"
+    },
+    {
+      "text": "I am not afraid to die.",
+      "name": "Sitting Bull",
+      "year": 1890,
+      "category": "military",
+      "source": "Spoken during his arrest"
+    },
+    {
+      "text": "More light!",
+      "name": "Johann Wolfgang von Goethe",
+      "year": 1832,
+      "category": "writer",
+      "source": "Asking for window blind to be opened"
+    },
+    {
+      "text": "Friends applaud, the comedy is over.",
+      "name": "Ludwig van Beethoven",
+      "year": 1827,
+      "category": "artist",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Turn on the lights, I don't want to go home in the dark.",
+      "name": "O. Henry",
+      "year": 1910,
+      "category": "writer",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Dammit... Don't you dare ask God to help me.",
+      "name": "Joan Crawford",
+      "year": 1977,
+      "category": "entertainer",
+      "source": "To housekeeper who was praying"
+    },
+    {
+      "text": "It is very beautiful over there.",
+      "name": "Thomas Edison",
+      "year": 1931,
+      "category": "scientist",
+      "source": "Looking out window shortly before coma"
+    },
+    {
+      "text": "Codeine... bourbon.",
+      "name": "Tallulah Bankhead",
+      "year": 1968,
+      "category": "entertainer",
+      "source": "Last coherent words"
+    },
+    {
+      "text": "I've had a hell of a lot of fun and I've enjoyed every minute of it.",
+      "name": "Errol Flynn",
+      "year": 1959,
+      "category": "entertainer",
+      "source": "Deathbed"
+    },
+    {
+      "text": "They couldn't hit an elephant at this distance.",
+      "name": "Gen. John Sedgwick",
+      "year": 1864,
+      "category": "military",
+      "source": "Right before being killed by sharpshooter"
+    },
+    {
+      "text": "Money can't buy life.",
+      "name": "Bob Marley",
+      "year": 1981,
+      "category": "artist",
+      "source": "Spoken to his son Ziggy"
+    },
+    {
+      "text": "I am about to--or I am going to--die: either expression is correct.",
+      "name": "Dominique Bouhours",
+      "year": 1702,
+      "category": "writer",
+      "source": "Grammarian's final words"
+    },
+    {
+      "text": "A dying man can do nothing easy.",
+      "name": "Benjamin Franklin",
+      "year": 1790,
+      "category": "political",
+      "source": "When advised to shift position"
+    },
+    {
+      "text": "Let us cross over the river and rest under the shade of the trees.",
+      "name": "Stonewall Jackson",
+      "year": 1863,
+      "category": "military",
+      "source": "Deathbed after Chancellorsville"
+    },
+    {
+      "text": "I finally get to see Marilyn.",
+      "name": "Joe DiMaggio",
+      "year": 1999,
+      "category": "entertainer",
+      "source": "Deathbed statement to lawyer"
+    },
+    {
+      "text": "Are you guys ready? Let's roll.",
+      "name": "Todd Beamer",
+      "year": 2001,
+      "category": "ordinary",
+      "source": "Flight 93 passenger records"
+    },
+    {
+      "text": "I'm going to the bathroom to read.",
+      "name": "Elvis Presley",
+      "year": 1977,
+      "category": "entertainer",
+      "source": "To his fiancée Ginger Alden"
+    },
+    {
+      "text": "Goodnight my darlings. I'll see you tomorrow.",
+      "name": "Noël Coward",
+      "year": 1973,
+      "category": "writer",
+      "source": "Spoken to friends"
+    },
+    {
+      "text": "I surrender.",
+      "name": "Salvador Dalí",
+      "year": 1989,
+      "category": "artist",
+      "source": "Hospital record"
+    },
+    {
+      "text": "I am losing.",
+      "name": "Frank Sinatra",
+      "year": 1998,
+      "category": "entertainer",
+      "source": "To his wife"
+    },
+    {
+      "text": "Leave the shower on.",
+      "name": "Richard Nixon",
+      "year": 1994,
+      "category": "political",
+      "source": "To a hospital attendant"
+    },
+    {
+      "text": "Tomorrow, at sunrise, I shall no longer be here.",
+      "name": "Nostradamus",
+      "year": 1566,
+      "category": "writer",
+      "source": "To his secretary"
+    },
+    {
+      "text": "My wallpaper and I are fighting a duel to the death. One or the other of us has to go.",
+      "name": "Oscar Wilde",
+      "year": 1900,
+      "category": "writer",
+      "source": "Reported by friends"
+    },
+    {
+      "text": "I am looking forward to seeing Bob again.",
+      "name": "Betty White",
+      "year": 2021,
+      "category": "entertainer",
+      "source": "Reported by friends"
+    },
+    {
+      "text": "It matters not how strait the gate, how charged with punishments the scroll, I am the master of my fate: I am the captain of my soul.",
+      "name": "Timothy McVeigh",
+      "year": 2001,
+      "category": "criminal",
+      "source": "Written statement before execution"
+    },
+    {
+      "text": "I am dying. Please... bring me a toothpick.",
+      "name": "Alfred Jarry",
+      "year": 1907,
+      "category": "writer",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Go on, get out. Last words are for fools who haven't said enough.",
+      "name": "Karl Marx",
+      "year": 1883,
+      "category": "political",
+      "source": "To his housekeeper"
+    },
+    {
+      "text": "I desire to go to Hell and not to Heaven.",
+      "name": "Niccolò Machiavelli",
+      "year": 1527,
+      "category": "political",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Let me sleep.",
+      "name": "George Gordon Byron",
+      "year": 1824,
+      "category": "writer",
+      "source": "Deathbed in Missolonghi"
+    },
+    {
+      "text": "Oh wow. Oh wow. Oh wow.",
+      "name": "Steve Jobs",
+      "year": 2011,
+      "category": "scientist",
+      "source": "Sister's eulogy"
+    },
+    {
+      "text": "I feel certain that I am going mad again.",
+      "name": "Virginia Woolf",
+      "year": 1941,
+      "category": "writer",
+      "source": "Suicide note to Leonard Woolf"
+    },
+    {
+      "text": "Now is not the time for making new enemies.",
+      "name": "Voltaire",
+      "year": 1778,
+      "category": "writer",
+      "source": "When asked by priest to renounce Satan"
+    },
+    {
+      "text": "Get my swan costume ready.",
+      "name": "Anna Pavlova",
+      "year": 1931,
+      "category": "artist",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Don't ask me how I am! I understand nothing more.",
+      "name": "Carl Jung",
+      "year": 1961,
+      "category": "scientist",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Pardon me, sir. I did not do it on purpose.",
+      "name": "Marie Antoinette",
+      "year": 1793,
+      "category": "political",
+      "source": "After stepping on her executioner's foot"
+    },
+    {
+      "text": "It's stopped.",
+      "name": "Joseph Henry Green",
+      "year": 1863,
+      "category": "scientist",
+      "source": "Checking his own pulse"
+    },
+    {
+      "text": "Is everybody happy? I want everybody to be happy. I know I'm happy.",
+      "name": "Ethel Barrymore",
+      "year": 1959,
+      "category": "entertainer",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Everything is an illusion.",
+      "name": "Mata Hari",
+      "year": 1917,
+      "category": "criminal",
+      "source": "Before execution"
+    },
+    {
+      "text": "I only regret that I have but one life to lose for my country.",
+      "name": "Nathan Hale",
+      "year": 1776,
+      "category": "military",
+      "source": "Before being hanged by the British"
+    },
+    {
+      "text": "Does nobody understand?",
+      "name": "James Joyce",
+      "year": 1941,
+      "category": "writer",
+      "source": "Following surgery"
+    },
+    {
+      "text": "Am I dying or is this my birthday?",
+      "name": "Lady Nancy Astor",
+      "year": 1964,
+      "category": "political",
+      "source": "Waking briefly before death"
+    },
+    {
+      "text": "I can't sleep.",
+      "name": "J.M. Barrie",
+      "year": 1937,
+      "category": "writer",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Nothing.",
+      "name": "François Rabelais",
+      "year": 1553,
+      "category": "writer",
+      "source": "When asked what he saw"
+    },
+    {
+      "text": "Please don't let me fall.",
+      "name": "Mary Surratt",
+      "year": 1865,
+      "category": "criminal",
+      "source": "Before execution for Lincoln's assassination"
+    },
+    {
+      "text": "God will pardon me. It is His trade.",
+      "name": "Heinrich Heine",
+      "year": 1856,
+      "category": "writer",
+      "source": "Deathbed"
+    },
+    {
+      "text": "I am ready.",
+      "name": "Woodrow Wilson",
+      "year": 1924,
+      "category": "political",
+      "source": "Deathbed"
+    },
+    {
+      "text": "What is the answer?... In that case, what is the question?",
+      "name": "Gertrude Stein",
+      "year": 1946,
+      "category": "writer",
+      "source": "To Alice B. Toklas"
+    },
+    {
+      "text": "Drink to me, drink to my health, you know I can't drink any more.",
+      "name": "Pablo Picasso",
+      "year": 1973,
+      "category": "artist",
+      "source": "Last words to friends"
+    },
+    {
+      "text": "God bless... God damn.",
+      "name": "James Thurber",
+      "year": 1961,
+      "category": "writer",
+      "source": "Muttered on deathbed"
+    },
+    {
+      "text": "I must go in, the fog is rising.",
+      "name": "Emily Dickinson",
+      "year": 1886,
+      "category": "writer",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Don't let it end like this. Tell them I said something.",
+      "name": "Pancho Villa",
+      "year": 1923,
+      "category": "military",
+      "source": "After being fatally wounded"
+    },
+    {
+      "text": "Why not? Yeah.",
+      "name": "Timothy Leary",
+      "year": 1996,
+      "category": "scientist",
+      "source": "Deathbed"
+    },
+    {
+      "text": "Shoot straight, you bastards. Don't make a mess of it!",
+      "name": "Breaker Morant",
+      "year": 1902,
+      "category": "military",
+      "source": "Execution via firing squad"
+    },
+    {
+      "text": "I have a terrific headache.",
+      "name": "Franklin D. Roosevelt",
+      "year": 1945,
+      "category": "political",
+      "source": "Before suffering cerebral hemorrhage"
+    },
+    {
+      "text": "I leave my soul to God, my heart to my friends, and my body to the soil.",
+      "name": "Unknown Miner",
+      "year": 1910,
+      "category": "ordinary",
+      "source": "Mining disaster scribbled note"
+    },
+    {
+      "text": "I know you are here to kill me. Shoot, coward, you are only going to kill a man.",
+      "name": "Che Guevara",
+      "year": 1967,
+      "category": "military",
+      "source": "To his executioner"
+    },
+    {
+      "text": "Help.",
+      "name": "Richard Nixon",
+      "year": 1994,
+      "category": "political",
+      "source": "Final word after stroke"
+    },
+    {
+      "text": "Tell my wife I love her.",
+      "name": "Unknown Flight 11 Passenger",
+      "year": 2001,
+      "category": "ordinary",
+      "source": "Emergency operator transcript"
+    },
+    {
+      "text": "Houston, we have a problem.",
+      "name": "Jack Swigert",
+      "year": 1970,
+      "category": "explorer",
+      "source": "Apollo 13 flight log (survived, but famous transmission)"
+    },
+    {
+      "text": "I've had eighteen straight whiskies... I think that's the record.",
+      "name": "Dylan Thomas",
+      "year": 1953,
+      "category": "writer",
+      "source": "To his mistress"
+    },
+    {
+      "text": "Such is life.",
+      "name": "Ned Kelly",
+      "year": 1880,
+      "category": "criminal",
+      "source": "Execution by hanging"
+    },
+    {
+      "text": "Well, they've finally got me.",
+      "name": "Unknown Robber",
+      "year": 1934,
+      "category": "criminal",
+      "source": "Police shootout transcript"
+    },
+    {
+      "text": "It's a beautiful day for flying.",
+      "name": "Vince Lombardi",
+      "year": 1970,
+      "category": "ordinary",
+      "source": "Hospital record"
+    },
+    {
+      "text": "You can keep the things of bronze and stone and give me one man to remember me just once a year.",
+      "name": "Damon Runyon",
+      "year": 1946,
+      "category": "writer",
+      "source": "Written statement"
+    },
+    {
+      "text": "Good dog.",
+      "name": "Vladimir Lenin",
+      "year": 1924,
+      "category": "political",
+      "source": "To a dog that brought him a dead bird"
+    }
+  ]
+}
